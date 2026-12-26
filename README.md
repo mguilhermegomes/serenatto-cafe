@@ -2,7 +2,7 @@
 
 ---
 
-# ☕ Serenatto Café - Landing Page Responsiva
+# ☕ Serenatto Café — Landing Page Responsiva & Arquitetura Sass
 
 Projeto de Landing Page responsiva desenvolvido com foco em arquitetura de CSS escalável, responsividade avançada, uso profissional de Sass e interações em JavaScript puro, simulando um cenário real de projeto front-end.
 
